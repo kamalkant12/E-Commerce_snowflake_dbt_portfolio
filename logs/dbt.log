@@ -1,0 +1,487 @@
+[0m14:54:11.229471 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 14:54:11.447158 | 77e5bc13-dc9a-4a4f-bc1e-5e2aa084dfb3 ==============================
+[0m14:54:11.447158 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:54:11.448170 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:54:11.812997 [error] [MainThread]: Encountered an error:
+
+[0m14:54:11.814998 [error] [MainThread]: Traceback (most recent call last):
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\dbt\task\init.py", line 324, in run
+    project_name = self.get_valid_project_name()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\dbt\task\init.py", line 278, in get_valid_project_name
+    name = click.prompt("Enter a name for your project (letters, digits, underscore)")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m14:54:11.817009 [debug] [MainThread]: Command `dbt init` failed at 14:54:11.815999 after 0.65 seconds
+[0m14:54:11.817009 [debug] [MainThread]: Flushing usage events
+[0m14:54:38.523016 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 14:54:38.610960 | f185feba-b611-46ee-a6fb-e6dfb94b49fc ==============================
+[0m14:54:38.610960 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:54:38.611971 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:54:56.275104 [debug] [MainThread]: Starter project path: D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m14:54:56.303808 [info ] [MainThread]: 
+Your new dbt project "Ecommerce" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:54:56.304795 [info ] [MainThread]: Setting up your profile.
+[0m14:55:07.010753 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:55:07.011753 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:55:07.011753 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:00:54.586547 [info ] [MainThread]: Profile Ecommerce written to C:\Users\KamalKant\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:00:54.587549 [debug] [MainThread]: Command `dbt init` succeeded at 15:00:54.587549 after 376.12 seconds
+[0m15:00:54.588554 [debug] [MainThread]: Flushing usage events
+[0m15:02:26.297968 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:02:26.394201 | 17f4ca0d-161a-4eb5-a684-3fb786ae7824 ==============================
+[0m15:02:26.394201 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:02:26.395187 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:02:26.459234 [info ] [MainThread]: dbt version: 1.11.11
+[0m15:02:26.460241 [info ] [MainThread]: python version: 3.12.10
+[0m15:02:26.461243 [info ] [MainThread]: python path: D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Scripts\python.exe
+[0m15:02:26.461243 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:02:26.999439 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:02:27.000426 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:02:27.000426 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:02:27.072630 [info ] [MainThread]: Using profiles dir at C:\Users\KamalKant\.dbt
+[0m15:02:27.072630 [info ] [MainThread]: Using profiles.yml file at C:\Users\KamalKant\.dbt\profiles.yml
+[0m15:02:27.073632 [info ] [MainThread]: Using dbt_project.yml file at D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\dbt_project.yml
+[0m15:02:27.085148 [info ] [MainThread]: adapter type: snowflake
+[0m15:02:27.086152 [info ] [MainThread]: adapter version: 1.11.5
+[0m15:02:27.087149 [info ] [MainThread]: Configuration:
+[0m15:02:27.087149 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:02:27.087149 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:02:27.088657 [info ] [MainThread]: Required dependencies:
+[0m15:02:27.088657 [debug] [MainThread]: Executing "git --help"
+[0m15:02:27.130186 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:02:27.130186 [debug] [MainThread]: STDERR: "b''"
+[0m15:02:27.131192 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:02:27.131192 [info ] [MainThread]: Connection:
+[0m15:02:27.131192 [info ] [MainThread]:   account: BCMXDPG-DW68109
+[0m15:02:27.132663 [info ] [MainThread]:   user: KAMALKANT
+[0m15:02:27.132663 [info ] [MainThread]:   database: ECOMMERCE
+[0m15:02:27.133654 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:02:27.133654 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m15:02:27.134654 [info ] [MainThread]:   schema: STAGING
+[0m15:02:27.134654 [info ] [MainThread]:   authenticator: None
+[0m15:02:27.135655 [info ] [MainThread]:   oauth_client_id: None
+[0m15:02:27.135655 [info ] [MainThread]:   query_tag: None
+[0m15:02:27.136656 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:02:27.136656 [info ] [MainThread]:   host: None
+[0m15:02:27.137658 [info ] [MainThread]:   port: None
+[0m15:02:27.138670 [info ] [MainThread]:   proxy_host: None
+[0m15:02:27.138670 [info ] [MainThread]:   proxy_port: None
+[0m15:02:27.139653 [info ] [MainThread]:   protocol: None
+[0m15:02:27.140653 [info ] [MainThread]:   connect_retries: 1
+[0m15:02:27.140653 [info ] [MainThread]:   connect_timeout: None
+[0m15:02:27.140653 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:02:27.140653 [info ] [MainThread]:   retry_all: False
+[0m15:02:27.142167 [info ] [MainThread]:   insecure_mode: False
+[0m15:02:27.142167 [info ] [MainThread]:   reuse_connections: True
+[0m15:02:27.143181 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:02:27.143181 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m15:02:27.144180 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m15:02:27.442119 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:02:30.472606 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:02:30.473605 [debug] [MainThread]: On debug: select 1 as id
+[0m15:02:30.473605 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:02:32.271234 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.798 seconds
+[0m15:02:32.272760 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:02:32.273774 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:02:32.274786 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\dbt_project.yml> not found
+
+[0m15:02:32.275771 [debug] [MainThread]: Command `dbt debug` failed at 15:02:32.275771 after 6.03 seconds
+[0m15:02:32.276773 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:02:32.276773 [debug] [MainThread]: On debug: Close
+[0m15:02:32.540426 [debug] [MainThread]: Flushing usage events
+[0m15:07:15.306489 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:07:15.452654 | 6ac7d43a-2140-409b-988e-1a7d207924c2 ==============================
+[0m15:07:15.452654 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:07:15.453654 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:07:15.482804 [info ] [MainThread]: dbt version: 1.11.11
+[0m15:07:15.483816 [info ] [MainThread]: python version: 3.12.10
+[0m15:07:15.483816 [info ] [MainThread]: python path: D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Scripts\python.exe
+[0m15:07:15.484813 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:07:16.132771 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:07:16.133775 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:07:16.134771 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:07:16.206208 [info ] [MainThread]: Using profiles dir at C:\Users\KamalKant\.dbt
+[0m15:07:16.207216 [info ] [MainThread]: Using profiles.yml file at C:\Users\KamalKant\.dbt\profiles.yml
+[0m15:07:16.207216 [info ] [MainThread]: Using dbt_project.yml file at D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\dbt_project.yml
+[0m15:07:16.209234 [info ] [MainThread]: adapter type: snowflake
+[0m15:07:16.209234 [info ] [MainThread]: adapter version: 1.11.5
+[0m15:07:16.210243 [info ] [MainThread]: Configuration:
+[0m15:07:16.210243 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:07:16.210243 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:07:16.211253 [info ] [MainThread]: Required dependencies:
+[0m15:07:16.211253 [debug] [MainThread]: Executing "git --help"
+[0m15:07:16.261961 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:07:16.262955 [debug] [MainThread]: STDERR: "b''"
+[0m15:07:16.262955 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:07:16.263958 [info ] [MainThread]: Connection:
+[0m15:07:16.263958 [info ] [MainThread]:   account: BCMXDPG-DW68109
+[0m15:07:16.263958 [info ] [MainThread]:   user: KAMALKANT
+[0m15:07:16.264957 [info ] [MainThread]:   database: ECOMMERCE
+[0m15:07:16.264957 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:07:16.264957 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m15:07:16.266474 [info ] [MainThread]:   schema: STAGING
+[0m15:07:16.266474 [info ] [MainThread]:   authenticator: None
+[0m15:07:16.267487 [info ] [MainThread]:   oauth_client_id: None
+[0m15:07:16.267487 [info ] [MainThread]:   query_tag: None
+[0m15:07:16.268494 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:07:16.268494 [info ] [MainThread]:   host: None
+[0m15:07:16.269488 [info ] [MainThread]:   port: None
+[0m15:07:16.269488 [info ] [MainThread]:   proxy_host: None
+[0m15:07:16.269488 [info ] [MainThread]:   proxy_port: None
+[0m15:07:16.270485 [info ] [MainThread]:   protocol: None
+[0m15:07:16.270485 [info ] [MainThread]:   connect_retries: 1
+[0m15:07:16.271494 [info ] [MainThread]:   connect_timeout: None
+[0m15:07:16.271494 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:07:16.272492 [info ] [MainThread]:   retry_all: False
+[0m15:07:16.272492 [info ] [MainThread]:   insecure_mode: False
+[0m15:07:16.273485 [info ] [MainThread]:   reuse_connections: True
+[0m15:07:16.273485 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:07:16.273485 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m15:07:16.274486 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m15:07:16.825272 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:07:16.953595 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:07:16.954599 [debug] [MainThread]: On debug: select 1 as id
+[0m15:07:16.954599 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:07:18.206648 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.253 seconds
+[0m15:07:18.208160 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:07:18.209169 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:07:18.210178 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\dbt_project.yml> not found
+
+[0m15:07:18.211176 [debug] [MainThread]: Command `dbt debug` failed at 15:07:18.210178 after 2.97 seconds
+[0m15:07:18.211176 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:07:18.211176 [debug] [MainThread]: On debug: Close
+[0m15:07:18.472846 [debug] [MainThread]: Flushing usage events
+[0m15:08:53.143039 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:08:53.244668 | 977879af-698d-4ac9-ab14-b3038959b08b ==============================
+[0m15:08:53.244668 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:08:53.245669 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:08:53.261189 [info ] [MainThread]: dbt version: 1.11.11
+[0m15:08:53.262186 [info ] [MainThread]: python version: 3.12.10
+[0m15:08:53.262186 [info ] [MainThread]: python path: D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\.venv\Scripts\python.exe
+[0m15:08:53.262186 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:08:53.936578 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:08:53.937574 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:08:53.937574 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:08:54.031236 [info ] [MainThread]: Using profiles dir at C:\Users\KamalKant\.dbt
+[0m15:08:54.032229 [info ] [MainThread]: Using profiles.yml file at C:\Users\KamalKant\.dbt\profiles.yml
+[0m15:08:54.032229 [info ] [MainThread]: Using dbt_project.yml file at D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\dbt_project.yml
+[0m15:08:54.034226 [info ] [MainThread]: adapter type: snowflake
+[0m15:08:54.035228 [info ] [MainThread]: adapter version: 1.11.5
+[0m15:08:54.035228 [info ] [MainThread]: Configuration:
+[0m15:08:54.036234 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:08:54.036234 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:08:54.037232 [info ] [MainThread]: Required dependencies:
+[0m15:08:54.037232 [debug] [MainThread]: Executing "git --help"
+[0m15:08:54.103191 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:08:54.103191 [debug] [MainThread]: STDERR: "b''"
+[0m15:08:54.104704 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:08:54.105725 [info ] [MainThread]: Connection:
+[0m15:08:54.105725 [info ] [MainThread]:   account: BCMXDPG-DW68109
+[0m15:08:54.105725 [info ] [MainThread]:   user: KAMALKANT
+[0m15:08:54.107246 [info ] [MainThread]:   database: ECOMMERCE
+[0m15:08:54.107246 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:08:54.107246 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m15:08:54.108254 [info ] [MainThread]:   schema: STAGING
+[0m15:08:54.108254 [info ] [MainThread]:   authenticator: None
+[0m15:08:54.109262 [info ] [MainThread]:   oauth_client_id: None
+[0m15:08:54.109262 [info ] [MainThread]:   query_tag: None
+[0m15:08:54.110265 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:08:54.110265 [info ] [MainThread]:   host: None
+[0m15:08:54.111258 [info ] [MainThread]:   port: None
+[0m15:08:54.112269 [info ] [MainThread]:   proxy_host: None
+[0m15:08:54.112269 [info ] [MainThread]:   proxy_port: None
+[0m15:08:54.113268 [info ] [MainThread]:   protocol: None
+[0m15:08:54.114257 [info ] [MainThread]:   connect_retries: 1
+[0m15:08:54.114257 [info ] [MainThread]:   connect_timeout: None
+[0m15:08:54.115256 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:08:54.115256 [info ] [MainThread]:   retry_all: False
+[0m15:08:54.116358 [info ] [MainThread]:   insecure_mode: False
+[0m15:08:54.116358 [info ] [MainThread]:   reuse_connections: True
+[0m15:08:54.117357 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:08:54.117357 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m15:08:54.118354 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m15:08:54.735023 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:08:54.825191 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:08:54.826188 [debug] [MainThread]: On debug: select 1 as id
+[0m15:08:54.826188 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:08:55.987183 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.161 seconds
+[0m15:08:55.988183 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:08:55.989189 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:08:55.990187 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Kamalkant\Projects\Ecommerce_Snowflake_Dbt\dbt_project.yml> not found
+
+[0m15:08:55.991186 [debug] [MainThread]: Command `dbt debug` failed at 15:08:55.991186 after 2.92 seconds
+[0m15:08:55.991186 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:08:55.991186 [debug] [MainThread]: On debug: Close
+[0m15:08:56.769262 [debug] [MainThread]: Flushing usage events
+[0m15:35:02.238904 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:35:02.336429 | 8bc791b7-2e03-48c4-b3e4-8c959d9d4c7e ==============================
+[0m15:35:02.336429 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:35:02.338424 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:35:02.360490 [info ] [MainThread]: dbt version: 1.11.11
+[0m15:35:02.361487 [info ] [MainThread]: python version: 3.12.10
+[0m15:35:02.361487 [info ] [MainThread]: python path: D:\Kamalkant\Projects\ecommerce_snowflake_dbt\.venv\Scripts\python.exe
+[0m15:35:02.362996 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:35:02.744650 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:35:02.745648 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:35:02.745648 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:35:02.813894 [info ] [MainThread]: Using profiles dir at C:\Users\KamalKant\.dbt
+[0m15:35:02.814892 [info ] [MainThread]: Using profiles.yml file at C:\Users\KamalKant\.dbt\profiles.yml
+[0m15:35:02.814892 [info ] [MainThread]: Using dbt_project.yml file at D:\Kamalkant\Projects\ecommerce_snowflake_dbt\dbt_project.yml
+[0m15:35:02.815899 [info ] [MainThread]: adapter type: snowflake
+[0m15:35:02.816893 [info ] [MainThread]: adapter version: 1.11.5
+[0m15:35:02.816893 [info ] [MainThread]: Configuration:
+[0m15:35:02.816893 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:35:02.817897 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:35:02.818900 [info ] [MainThread]: Required dependencies:
+[0m15:35:02.818900 [debug] [MainThread]: Executing "git --help"
+[0m15:35:02.860245 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:35:02.860245 [debug] [MainThread]: STDERR: "b''"
+[0m15:35:02.861250 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:35:02.862238 [info ] [MainThread]: Connection:
+[0m15:35:02.862238 [info ] [MainThread]:   account: BCMXDPG-DW68109
+[0m15:35:02.863240 [info ] [MainThread]:   user: KAMALKANT
+[0m15:35:02.863240 [info ] [MainThread]:   database: ECOMMERCE
+[0m15:35:02.864756 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:35:02.864756 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m15:35:02.865774 [info ] [MainThread]:   schema: STAGING
+[0m15:35:02.865774 [info ] [MainThread]:   authenticator: None
+[0m15:35:02.866776 [info ] [MainThread]:   oauth_client_id: None
+[0m15:35:02.866776 [info ] [MainThread]:   query_tag: None
+[0m15:35:02.866776 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:35:02.867777 [info ] [MainThread]:   host: None
+[0m15:35:02.867777 [info ] [MainThread]:   port: None
+[0m15:35:02.868775 [info ] [MainThread]:   proxy_host: None
+[0m15:35:02.868775 [info ] [MainThread]:   proxy_port: None
+[0m15:35:02.868775 [info ] [MainThread]:   protocol: None
+[0m15:35:02.869768 [info ] [MainThread]:   connect_retries: 1
+[0m15:35:02.869768 [info ] [MainThread]:   connect_timeout: None
+[0m15:35:02.870770 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:35:02.870770 [info ] [MainThread]:   retry_all: False
+[0m15:35:02.870770 [info ] [MainThread]:   insecure_mode: False
+[0m15:35:02.871774 [info ] [MainThread]:   reuse_connections: True
+[0m15:35:02.871774 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:35:02.871774 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m15:35:02.872774 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m15:35:03.156867 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:35:03.212033 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:35:03.213030 [debug] [MainThread]: On debug: select 1 as id
+[0m15:35:03.213030 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:35:03.981056 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m15:35:03.982072 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m15:35:03.982072 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:35:03.983077 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m15:35:03.983077 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Kamalkant\Projects\ecommerce_snowflake_dbt\dbt_project.yml> not found
+
+[0m15:35:03.984613 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to connect to DB: BCMXDPG-DW68109.snowflakecomputing.com:443. Incorrect username or password was specified.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:35:03.985624 [debug] [MainThread]: Command `dbt debug` failed at 15:35:03.985624 after 1.81 seconds
+[0m15:35:03.986638 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:35:03.986638 [debug] [MainThread]: On debug: No close available on handle
+[0m15:35:03.986638 [debug] [MainThread]: Flushing usage events
+[0m15:35:23.318420 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:35:23.421732 | 118ae154-3b02-4868-abcb-6fc750918089 ==============================
+[0m15:35:23.421732 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:35:23.423732 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:35:23.447853 [info ] [MainThread]: dbt version: 1.11.11
+[0m15:35:23.447853 [info ] [MainThread]: python version: 3.12.10
+[0m15:35:23.448853 [info ] [MainThread]: python path: D:\Kamalkant\Projects\ecommerce_snowflake_dbt\.venv\Scripts\python.exe
+[0m15:35:23.448853 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:35:23.912026 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:35:23.913037 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:35:23.913037 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:35:23.997977 [info ] [MainThread]: Using profiles dir at C:\Users\KamalKant\.dbt
+[0m15:35:23.998974 [info ] [MainThread]: Using profiles.yml file at C:\Users\KamalKant\.dbt\profiles.yml
+[0m15:35:23.998974 [info ] [MainThread]: Using dbt_project.yml file at D:\Kamalkant\Projects\ecommerce_snowflake_dbt\dbt_project.yml
+[0m15:35:23.999979 [info ] [MainThread]: adapter type: snowflake
+[0m15:35:24.001492 [info ] [MainThread]: adapter version: 1.11.5
+[0m15:35:24.002504 [info ] [MainThread]: Configuration:
+[0m15:35:24.002504 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:35:24.003506 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:35:24.004509 [info ] [MainThread]: Required dependencies:
+[0m15:35:24.005503 [debug] [MainThread]: Executing "git --help"
+[0m15:35:24.061255 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:35:24.062257 [debug] [MainThread]: STDERR: "b''"
+[0m15:35:24.063252 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:35:24.064255 [info ] [MainThread]: Connection:
+[0m15:35:24.065257 [info ] [MainThread]:   account: BCMXDPG-DW68109
+[0m15:35:24.065257 [info ] [MainThread]:   user: KAMALKANT
+[0m15:35:24.066254 [info ] [MainThread]:   database: ECOMMERCE
+[0m15:35:24.067252 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:35:24.067252 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m15:35:24.068254 [info ] [MainThread]:   schema: STAGING
+[0m15:35:24.068254 [info ] [MainThread]:   authenticator: None
+[0m15:35:24.069255 [info ] [MainThread]:   oauth_client_id: None
+[0m15:35:24.069255 [info ] [MainThread]:   query_tag: None
+[0m15:35:24.070763 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:35:24.071780 [info ] [MainThread]:   host: None
+[0m15:35:24.071780 [info ] [MainThread]:   port: None
+[0m15:35:24.072775 [info ] [MainThread]:   proxy_host: None
+[0m15:35:24.073773 [info ] [MainThread]:   proxy_port: None
+[0m15:35:24.073773 [info ] [MainThread]:   protocol: None
+[0m15:35:24.074780 [info ] [MainThread]:   connect_retries: 1
+[0m15:35:24.075784 [info ] [MainThread]:   connect_timeout: None
+[0m15:35:24.076776 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:35:24.077778 [info ] [MainThread]:   retry_all: False
+[0m15:35:24.077778 [info ] [MainThread]:   insecure_mode: False
+[0m15:35:24.078779 [info ] [MainThread]:   reuse_connections: True
+[0m15:35:24.079779 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:35:24.079779 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m15:35:24.081293 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m15:35:24.372088 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:35:24.436267 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:35:24.436267 [debug] [MainThread]: On debug: select 1 as id
+[0m15:35:24.436267 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:35:25.256946 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m15:35:25.257946 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m15:35:25.257946 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:35:25.258946 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m15:35:25.259949 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Kamalkant\Projects\ecommerce_snowflake_dbt\dbt_project.yml> not found
+
+[0m15:35:25.259949 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to connect to DB: BCMXDPG-DW68109.snowflakecomputing.com:443. Incorrect username or password was specified.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:35:25.260944 [debug] [MainThread]: Command `dbt debug` failed at 15:35:25.260944 after 2.01 seconds
+[0m15:35:25.261949 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:35:25.261949 [debug] [MainThread]: On debug: No close available on handle
+[0m15:35:25.261949 [debug] [MainThread]: Flushing usage events
+[0m15:36:50.849570 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:36:50.937391 | f969ac30-5325-4185-8c14-6d9d5d89726f ==============================
+[0m15:36:50.937391 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:36:50.938385 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:36:50.962863 [info ] [MainThread]: dbt version: 1.11.11
+[0m15:36:50.965002 [info ] [MainThread]: python version: 3.12.10
+[0m15:36:50.966025 [info ] [MainThread]: python path: D:\Kamalkant\Projects\ecommerce_snowflake_dbt\.venv\Scripts\python.exe
+[0m15:36:50.967028 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:36:51.498582 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:36:51.499583 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:36:51.499583 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:36:51.572964 [info ] [MainThread]: Using profiles dir at C:\Users\KamalKant\.dbt
+[0m15:36:51.573972 [info ] [MainThread]: Using profiles.yml file at C:\Users\KamalKant\.dbt\profiles.yml
+[0m15:36:51.574981 [info ] [MainThread]: Using dbt_project.yml file at D:\Kamalkant\Projects\ecommerce_snowflake_dbt\dbt_project.yml
+[0m15:36:51.574981 [info ] [MainThread]: adapter type: snowflake
+[0m15:36:51.575980 [info ] [MainThread]: adapter version: 1.11.5
+[0m15:36:51.576981 [info ] [MainThread]: Configuration:
+[0m15:36:51.576981 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:36:51.576981 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:36:51.577981 [info ] [MainThread]: Required dependencies:
+[0m15:36:51.577981 [debug] [MainThread]: Executing "git --help"
+[0m15:36:51.619782 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:36:51.620783 [debug] [MainThread]: STDERR: "b''"
+[0m15:36:51.621805 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:36:51.621805 [info ] [MainThread]: Connection:
+[0m15:36:51.622785 [info ] [MainThread]:   account: BCMXDPG-DW68109
+[0m15:36:51.622785 [info ] [MainThread]:   user: KAMALKANT
+[0m15:36:51.623785 [info ] [MainThread]:   database: ECOMMERCE
+[0m15:36:51.623785 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:36:51.624783 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m15:36:51.624783 [info ] [MainThread]:   schema: STAGING
+[0m15:36:51.624783 [info ] [MainThread]:   authenticator: None
+[0m15:36:51.626301 [info ] [MainThread]:   oauth_client_id: None
+[0m15:36:51.626301 [info ] [MainThread]:   query_tag: None
+[0m15:36:51.626301 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:36:51.627304 [info ] [MainThread]:   host: None
+[0m15:36:51.628301 [info ] [MainThread]:   port: None
+[0m15:36:51.629302 [info ] [MainThread]:   proxy_host: None
+[0m15:36:51.629302 [info ] [MainThread]:   proxy_port: None
+[0m15:36:51.630301 [info ] [MainThread]:   protocol: None
+[0m15:36:51.630301 [info ] [MainThread]:   connect_retries: 1
+[0m15:36:51.631307 [info ] [MainThread]:   connect_timeout: None
+[0m15:36:51.632304 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:36:51.632304 [info ] [MainThread]:   retry_all: False
+[0m15:36:51.633306 [info ] [MainThread]:   insecure_mode: False
+[0m15:36:51.634308 [info ] [MainThread]:   reuse_connections: True
+[0m15:36:51.634308 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:36:51.635302 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m15:36:51.636810 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m15:36:51.930460 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:36:51.992513 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:36:51.993513 [debug] [MainThread]: On debug: select 1 as id
+[0m15:36:51.993513 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:36:53.029411 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.036 seconds
+[0m15:36:53.030409 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:36:53.031407 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:36:53.032398 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Kamalkant\Projects\ecommerce_snowflake_dbt\dbt_project.yml> not found
+
+[0m15:36:53.033908 [debug] [MainThread]: Command `dbt debug` failed at 15:36:53.033908 after 2.24 seconds
+[0m15:36:53.034935 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:36:53.035945 [debug] [MainThread]: On debug: Close
+[0m15:36:53.267285 [debug] [MainThread]: Flushing usage events
