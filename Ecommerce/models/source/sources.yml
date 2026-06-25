@@ -1,0 +1,7 @@
+sources:
+  - name: staging
+    database: ECOMMERCE  
+    schema: staging  
+    tables:
+      - name: staging_ecommerce
+      - name: staging
