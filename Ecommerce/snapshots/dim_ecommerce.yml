@@ -1,0 +1,10 @@
+snapshots:
+  - name: dim_ecommerce
+    relation: ref('ecommerce')
+    config:
+      database: ECOMMERCE
+      schema: gold
+      strategy: timestamp
+      unique_key: hash_key
+      updated_at: dbt_loaded_at
+      dbt_valid_to_current: "to_date('9999-12-31')" 

@@ -5,3 +5,4 @@ sources:
     tables:
       - name: staging_ecommerce
       - name: staging
+      - name: ecommerce
